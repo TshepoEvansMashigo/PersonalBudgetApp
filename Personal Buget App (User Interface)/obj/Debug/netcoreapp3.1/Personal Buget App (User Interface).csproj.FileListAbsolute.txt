@@ -1,0 +1,19 @@
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).exe
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).deps.json
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).runtimeconfig.json
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).runtimeconfig.dev.json
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).dll
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\bin\Debug\netcoreapp3.1\Personal Buget App (User Interface).pdb
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\MainWindow.g.cs
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\App.g.cs
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface)_MarkupCompile.cache
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface)_MarkupCompile.lref
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\MainWindow.baml
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).g.resources
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).AssemblyInfoInputs.cache
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).AssemblyInfo.cs
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).csproj.CoreCompileInputs.cache
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).dll
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).pdb
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).genruntimeconfig.cache
+C:\Users\mtsha\source\repos\Personal Buget App (User Interface)\Personal Buget App (User Interface)\obj\Debug\netcoreapp3.1\Personal Buget App (User Interface).csprojAssemblyReference.cache

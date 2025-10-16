@@ -1,0 +1,315 @@
+﻿<Window x:Class="Personal_Buget_App__User_Interface_.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Personal_Buget_App__User_Interface_"
+        mc:Ignorable="d"
+        Title="MainWindow" >
+    <DockPanel>
+        <StackPanel Orientation="Vertical" DockPanel.Dock="Left">
+            <Label Content="Personal Budget Application" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" FontSize="22" FontFamily="Arial Rounded MT Bold" FontWeight="Bold"/>
+            <GroupBox Header="Users Budget Information" Margin="8,5,0,0" BorderBrush="Black" >
+                <StackPanel Orientation="Vertical">
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Income"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox Width="142" Background="AliceBlue" Name="txtIncome" TextChanged="txtIncome_TextChanged" />
+                    </StackPanel>
+                    <StackPanel>
+                        <Label Content="Expenses" FontSize="14" FontWeight="Bold" />
+                    </StackPanel>
+                    <StackPanel>
+                        <Label Content="Tax Deductions"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtTaxDeductions" Width="142" Background="AliceBlue"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Estimated Monthly Expenditure" FontSize="14" FontWeight="Bold"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Groceries"/>
+                        <Label Content="Travel Cost" Margin="100,0,0,0"/>
+                        <Label Content="Water And Lights" Margin="100,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtGroceries" Width="142" Background="AliceBlue"/>
+                        <TextBox x:Name="txtTravelCost" Width="142" Background="AliceBlue" Margin="23,0,0,0"/>
+                        <TextBox x:Name="txtWaterAndLights" Width="142" Background="AliceBlue" Margin="24,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="CellPhone bill"/>
+                        <Label Content="Other Expense" Margin="77,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtCellphone" Width="142" Margin="0,0,0,10" Background="AliceBlue"/>
+                        <TextBox x:Name="txtOtherExpenses" Width="142"  Background="AliceBlue" Margin="23,0,0,10"/>
+                        <Button x:Name="btnExpenses" Content="ADD EXPENSES" Padding="5"   Margin="25,0,0,0" FontWeight="Bold"  Background="DarkGreen" Foreground="White" Click="btnExpenses_Click" IsEnabled="False" >
+                            <Button.Resources>
+                                <Style TargetType="{x:Type Border}">
+                                    <Setter Property="CornerRadius" Value="5"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+
+
+                </StackPanel>
+            </GroupBox>
+            <StackPanel Orientation="Horizontal" Margin="0,15,0,0" Name="spInterationButtons" Visibility="Collapsed">
+                <Button x:Name="btnHomeLoan" Content="HOME LOAN" Margin="10,0,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Click="btnHomeLoan_Click"  >
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+                <Button x:Name="btnCarLoan" Content="CAR LOAN" Margin="10,0,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Click="btnCarLoan_Click" >
+                    <Button.Resources>
+                        <Style TargetType="{x:Type Border}">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+                <Button x:Name="btnSavings" Content="SAVINGS" Margin="10,0,0,0" VerticalAlignment="Top" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Click="btnSavings_Click" >
+                    <Button.Resources>
+                        <Style TargetType="{x:Type Border}">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+
+            </StackPanel>
+            <GroupBox Header="Home Loan" Margin="10,0,0,0" BorderBrush="Black" Name="gbHomeLoan" Visibility="Collapsed">
+                <StackPanel Orientation="Vertical">
+                    <Label Content="Property Type" FontWeight="Bold"/>
+                    <StackPanel Orientation="Horizontal">
+                        <RadioButton x:Name="rbRent" Content="Rent" Checked="rbRent_Checked"/>
+                        <RadioButton x:Name="rdBuy" Content="Buying Property" Margin="30,0,0,0" Checked="rdBuy_Checked"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Vertical">
+                        <StackPanel Orientation="Vertical" Name="stRentloan" Visibility="Collapsed">
+                            <Label Content="Rent Property" FontWeight="Bold"/>
+                            <Label Content="Monthly Rental Price"/>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBox x:Name="txtRentMonthlyPrice" Width="142" Background="AliceBlue"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </StackPanel>
+                    <StackPanel Orientation="Vertical" Name="spBuyLoan" Visibility="Collapsed">
+                        <Label Content="Buying Property" FontWeight="Bold"/>
+                        <StackPanel Orientation="Horizontal">
+                            <Label Content="Purchase Price"/>
+                            <Label Content="Total Deposit" Margin="70,0,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal">
+                            <TextBox x:Name="txtPurchasePrice" Width="142" Background="AliceBlue"/>
+                            <TextBox x:Name="txtHomeDeposit" Width="142" Background="AliceBlue" Margin="20,0,0,0"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Label Content="Intrest Rate"/>
+                            <Label Content="Months" Margin="86,0,0,0"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBox x:Name="txtHomeIntrestRate"  Width="142" Background="AliceBlue"/>
+                            <TextBox x:Name="txtHomeMonths"  Width="142" Background="AliceBlue" Margin="20,0,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Car Loan" Margin="10,0,0,0" BorderBrush="Black" Name="gbCarLoan" Visibility="Collapsed">
+                <StackPanel Orientation="Vertical">
+                    <Label Content="Model And Make"/>
+                    <StackPanel Orientation="Horizontal" >
+                        <TextBox x:Name="txtCarModelAndMake" Width="142" Background="AliceBlue"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Purchase Price"/>
+                        <Label Content="Total Deposit" Margin="70,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtCarPurchasePrice"  Width="142" Background="AliceBlue"/>
+                        <TextBox x:Name="txtCarTotalDeposit"  Width="142" Background="AliceBlue" Margin="20,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Intrest Rate"/>
+                        <Label Content="Insurance" Margin="87,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtCarIntrestRate"  Width="142" Background="AliceBlue"/>
+                        <TextBox x:Name="txtCarInsurance"  Width="142" Background="AliceBlue" Margin="20,0,0,0"/>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Saving Loan" Margin="10,0,0,0" BorderBrush="Black" Name="gbSavings" Visibility="Collapsed">
+                <StackPanel Orientation="Vertical">
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Savings"/>
+                        <Label Content="Years" Margin="108,0,0,0" />
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtSavingsPrice" Width="142" Background="AliceBlue"/>
+                        <TextBox x:Name="txtSavingsYears"  Width="142" Background="AliceBlue" Margin="20,0,0,0"/>
+                    </StackPanel>
+                    <Label Content="Reason"/>
+                    <TextBox x:Name="txtSavingsReason" Width="302" HorizontalAlignment="Left" Height="61" Background="AliceBlue">
+
+                    </TextBox>
+                </StackPanel>
+
+            </GroupBox>
+        </StackPanel>
+        <GroupBox Header="Calculation and Estimations" DockPanel.Dock="Right" Margin="5,51,00,0" BorderBrush="Black">
+            <ScrollViewer VerticalScrollBarVisibility="Visible" Height="814">
+                <StackPanel Orientation="Vertical">
+                    <StackPanel Orientation="Horizontal" Margin="50,15,0,0">
+                        <Button Content="Calculate House Monthly Repayment" Margin="10,0,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Name="btnCalHouse" Click="btnCalHouse_Click" IsEnabled="False"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                        <Button Content="Calculate Car Monthly Repayment" Margin="10,0,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Name="btnCalCar" Click="btnCalCar_Click" IsEnabled="False"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                        <Button Content="Calculate Deductions" Margin="10,0,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2"  Name="btnCalDeductions" Click="btnCalDeductions_Click"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="50,0,0,0">
+                        <Button Content="Display Expenses" Margin="10,10,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Name="btnDisplayExpenses" Click="btnDisplayExpenses_Click"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                        <Button Content="Savings" Margin="10,10,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Name="btnSavingsDisplay" Click="btnSavingsDisplay_Click" IsEnabled="False"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                        <Button Content="Clear" Margin="10,10,0,0" Background="AliceBlue" Padding="6" FontWeight="Bold" BorderThickness="2" Name="btnClearDisplay"  Click="btnClearDisplay_Click"  >
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="15"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                    <StackPanel Orientation="Vertical">
+                        <GroupBox Header="House Monthly Repayment" BorderBrush="Black" Name="gbHouseMonthlyRepayment" Visibility="Collapsed" FontWeight="Bold">
+                            <StackPanel Orientation="Vertical">
+                                <StackPanel Orientation="Horizontal">
+                                    <StackPanel Orientation="Vertical" Margin="15,40,0,0">
+                                        <Label Content="House Monthly Repayment" FontWeight="Bold" FontSize="24" />
+                                        <Label Content="R0" FontSize="72" FontFamily="Showcard Gothic" Name="lblHousePrice" />
+                                    </StackPanel>
+                                    <Image  Stretch="Fill" Source="/house.png" Height="190"  Width="238" Margin="20,30,0,0" HorizontalAlignment="Center"/>
+                                    <Image  Stretch="Fill" Source="/alert.png" Height="120" Width="238" Name="houseAlert" Visibility="Collapsed" Margin="10,0,0,0"/>
+
+                                </StackPanel>
+
+                                <StackPanel Orientation="Horizontal">
+
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                        <GroupBox Header="Car Monthly Repayment" BorderBrush="Black" Name="gbCarMonthlyRepayment" Visibility="Collapsed" FontWeight="Bold">
+                            <StackPanel Orientation="Vertical">
+                                <StackPanel Orientation="Horizontal">
+                                    <StackPanel Orientation="Vertical" Margin="25,20,0,0">
+                                        <Label Content="Car Monthly Repayment" FontWeight="Bold" FontSize="24"/>
+                                        <Label Content="R0" FontSize="72" FontFamily="Showcard Gothic" Name="lblCarPrice" />
+                                    </StackPanel>
+                                    <Image  Stretch="Fill" Source="/cacliparttransparentbackground.png" Height="190" Width="238" Margin="30,10,0,0"/>
+                                    <Label Content="Car Label " Name="lblCarNameAndMake" Margin="10,60,0,0" FontFamily="Forte" FontSize="24" />
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                        <GroupBox Header="Savings" Name="gbMonthlySavingsRepayment" Visibility="Collapsed" FontWeight="Bold" BorderBrush="Black">
+                            <StackPanel Orientation="Vertical">
+                                <StackPanel Orientation="Horizontal">
+                                    <StackPanel Orientation="Vertical">
+                                        <Label Content="Savings Monthly Repayment" FontSize="24" FontWeight="Bold"/>
+                                        <Label Content="SAVINGS AMOUNT" Margin="0" FontWeight="Normal" FontSize="16"/>
+                                        <Label Content="R0" FontSize="72" FontFamily="Showcard Gothic"  Name="lblMonthlySavingAmount"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Vertical">
+                                        <Label Content="MONTHLY SAVINGS" Margin="5,35,100,0" FontWeight="Normal" FontSize="16"/>
+                                        <Label Content="R0" FontSize="72" FontFamily="Showcard Gothic" Name="lblMonthlySaving" />
+                                    </StackPanel>
+                                    <StackPanel Orientation="Vertical">
+                                        <Label Content="YEARS" Margin="5,35,100,0" FontWeight="Normal" FontSize="16"/>
+                                        <Label Content="0" FontSize="72" FontFamily="Showcard Gothic"  Name="lblSavingsYears" />
+                                    </StackPanel>
+                                    <Image Stretch="Fill" Source="/savings.png" Height="190" Width="238" Margin="15"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                        <GroupBox Header="Calculate Deductions" Name="gbMonthlyDeductions" Visibility="Collapsed" FontWeight="Bold" BorderBrush="Black">
+                            <StackPanel Orientation="Vertical">
+                                <StackPanel Orientation="Horizontal" Name="spDeductionsHouse" Visibility="Collapsed">
+                                    <Image  Stretch="Fill" Source="/house.png" Height="21" Width="53" Margin="15,0,0,0"/>
+                                    <Label Content="HOMELOAN MONTHLY REPAYMENT" Margin="200,7,0,0" FontWeight="Bold"/>
+                                    <Label Content="R0" Margin="50,0,0,0" FontWeight="Bold" FontSize="20" Name="lblDeductionsHomeloan"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Name="spDeductionsCar" Visibility="Collapsed">
+                                    <Image  Stretch="Fill" Source="/cacliparttransparentbackground.png" Height="21" Width="53" Margin="15"/>
+                                    <Label Content="CARLOAN MONTHLY REPAYMENT" Margin="184,7,0,0" FontWeight="Bold"/>
+                                    <Label Content="R0" Margin="64,0,0,0" FontWeight="Bold" FontSize="20" Name="lblDeductionsCarloan"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Name="spDeductionSavings" Visibility="Collapsed">
+                                    <Image  Stretch="Fill" Source="/savings.png" Height="21" Width="53" Margin="15"/>
+                                    <Label Content="SAVINGS MONTHLY" Margin="184,7,0,0" FontWeight="Bold"/>
+                                    <Label Content="R0" Margin="142,0,0,0" FontWeight="Bold" FontSize="20" Name="lblDeductionsSavings"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Name="spDeductionsExpenditures">
+                                    <Image  Stretch="Fill" Source="/savings.png" Height="21" Width="53" Margin="15"/>
+                                    <Label Content="TOTAL MONTHLY EXPENDITURES" Margin="184,7,0,0" FontWeight="Bold"/>
+                                    <Label x:Name="lblDeductionsExpenditure" Content="R0" Margin="66,0,0,0" FontWeight="Bold" FontSize="20"/>
+                                </StackPanel>
+
+                                <Label Content="AFTER ALL DEDUCTIONS" FontWeight="Bold" FontSize="24"/>
+                                <StackPanel Orientation="Horizontal">
+                                    <Label Content="R0" FontSize="72" FontFamily="Showcard Gothic" Name="lblDeductionsAfter" />
+                                    <Image Source="/note.png" Height="84" Name="imgNote"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                        <GroupBox Header="Deductions in descending order" Name="gbDeductionsDisplay" Visibility="Collapsed" FontWeight="Bold" BorderBrush="Black">
+                            <StackPanel Orientation="Vertical" Name="spDisplayExpenses">
+
+                            </StackPanel>
+
+                        </GroupBox>
+                        <GroupBox x:Name="gbWellcomeScreen">
+                            <Image Source="/g1042.png" Height="700"/>
+                        </GroupBox>
+
+                    </StackPanel>
+
+
+                </StackPanel>
+
+            </ScrollViewer>
+
+        </GroupBox>
+    </DockPanel>
+</Window>
